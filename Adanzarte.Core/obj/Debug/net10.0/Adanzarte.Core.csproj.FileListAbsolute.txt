@@ -1,0 +1,11 @@
+F:\Proyectos .Net\Adanzarte\Adanzarte.Core\bin\Debug\net10.0\Adanzarte.Core.deps.json
+F:\Proyectos .Net\Adanzarte\Adanzarte.Core\bin\Debug\net10.0\Adanzarte.Core.dll
+F:\Proyectos .Net\Adanzarte\Adanzarte.Core\bin\Debug\net10.0\Adanzarte.Core.pdb
+F:\Proyectos .Net\Adanzarte\Adanzarte.Core\obj\Debug\net10.0\Adanzarte.Core.GeneratedMSBuildEditorConfig.editorconfig
+F:\Proyectos .Net\Adanzarte\Adanzarte.Core\obj\Debug\net10.0\Adanzarte.Core.AssemblyInfoInputs.cache
+F:\Proyectos .Net\Adanzarte\Adanzarte.Core\obj\Debug\net10.0\Adanzarte.Core.AssemblyInfo.cs
+F:\Proyectos .Net\Adanzarte\Adanzarte.Core\obj\Debug\net10.0\Adanzarte.Core.csproj.CoreCompileInputs.cache
+F:\Proyectos .Net\Adanzarte\Adanzarte.Core\obj\Debug\net10.0\Adanzarte.Core.dll
+F:\Proyectos .Net\Adanzarte\Adanzarte.Core\obj\Debug\net10.0\refint\Adanzarte.Core.dll
+F:\Proyectos .Net\Adanzarte\Adanzarte.Core\obj\Debug\net10.0\Adanzarte.Core.pdb
+F:\Proyectos .Net\Adanzarte\Adanzarte.Core\obj\Debug\net10.0\ref\Adanzarte.Core.dll

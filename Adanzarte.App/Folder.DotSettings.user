@@ -1,0 +1,7 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/AssemblyExplorer/XmlDocument/@EntryValue">&lt;AssemblyExplorer&gt;&#xD;
+  &lt;Assembly Path="F:\Proyectos .Net\Adanzarte\Adanzarte.Core\bin\Debug\net10.0\Adanzarte.Core.dll" /&gt;&#xD;
+  &lt;Assembly Path="F:\Proyectos .Net\Adanzarte\Adanzarte.Data\bin\Debug\net10.0\Adanzarte.Data.dll" /&gt;&#xD;
+  &lt;Assembly Path="F:\Proyectos .Net\Adanzarte\Adanzarte.Services\bin\Debug\net10.0\Adanzarte.Services.dll" /&gt;&#xD;
+&lt;/AssemblyExplorer&gt;</s:String>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=ed3b1c2e_002D5abc_002D07a6_002D43b7_002D95801d65a625_0023Adanzarte_002EApp/@EntryIndexedValue">True</s:Boolean></wpf:ResourceDictionary>

@@ -1,0 +1,15 @@
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\bin\Debug\net10.0\Adanzarte.Data.deps.json
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\bin\Debug\net10.0\Adanzarte.Data.dll
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\bin\Debug\net10.0\Adanzarte.Data.pdb
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\bin\Debug\net10.0\Adanzarte.Core.dll
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\bin\Debug\net10.0\Adanzarte.Core.pdb
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\obj\Debug\net10.0\Adanzarte.Data.csproj.AssemblyReference.cache
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\obj\Debug\net10.0\Adanzarte.Data.GeneratedMSBuildEditorConfig.editorconfig
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\obj\Debug\net10.0\Adanzarte.Data.AssemblyInfoInputs.cache
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\obj\Debug\net10.0\Adanzarte.Data.AssemblyInfo.cs
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\obj\Debug\net10.0\Adanzarte.Data.csproj.CoreCompileInputs.cache
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\obj\Debug\net10.0\Adanzart.3E51B96D.Up2Date
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\obj\Debug\net10.0\Adanzarte.Data.dll
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\obj\Debug\net10.0\refint\Adanzarte.Data.dll
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\obj\Debug\net10.0\Adanzarte.Data.pdb
+F:\Proyectos .Net\Adanzarte\Adanzarte.Data\obj\Debug\net10.0\ref\Adanzarte.Data.dll

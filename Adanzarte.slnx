@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Adanzarte.App/Adanzarte.App.csproj" />
+  <Project Path="Adanzarte.Core/Adanzarte.Core.csproj" />
+  <Project Path="Adanzarte.Data/Adanzarte.Data.csproj" />
+  <Project Path="Adanzarte.Services/Adanzarte.Services.csproj" />
+</Solution>

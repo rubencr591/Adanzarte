@@ -1,0 +1,15 @@
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\bin\Debug\net10.0\Adanzarte.Services.deps.json
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\bin\Debug\net10.0\Adanzarte.Services.dll
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\bin\Debug\net10.0\Adanzarte.Services.pdb
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\bin\Debug\net10.0\Adanzarte.Core.dll
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\bin\Debug\net10.0\Adanzarte.Core.pdb
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\obj\Debug\net10.0\Adanzarte.Services.csproj.AssemblyReference.cache
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\obj\Debug\net10.0\Adanzarte.Services.GeneratedMSBuildEditorConfig.editorconfig
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\obj\Debug\net10.0\Adanzarte.Services.AssemblyInfoInputs.cache
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\obj\Debug\net10.0\Adanzarte.Services.AssemblyInfo.cs
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\obj\Debug\net10.0\Adanzarte.Services.csproj.CoreCompileInputs.cache
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\obj\Debug\net10.0\Adanzart.1EA15A7D.Up2Date
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\obj\Debug\net10.0\Adanzarte.Services.dll
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\obj\Debug\net10.0\refint\Adanzarte.Services.dll
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\obj\Debug\net10.0\Adanzarte.Services.pdb
+F:\Proyectos .Net\Adanzarte\Adanzarte.Services\obj\Debug\net10.0\ref\Adanzarte.Services.dll
